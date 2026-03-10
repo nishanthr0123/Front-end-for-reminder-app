@@ -1,0 +1,309 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+/* Background Image */
+
+body{
+
+background:
+linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("room-bg.png");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+min-height:100vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+
+/* Main Card */
+
+.app{
+
+background:rgba(255,255,255,0.15);
+
+backdrop-filter:blur(10px);
+
+width:380px;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+
+text-align:center;
+
+color:white;
+
+}
+
+/* Header */
+
+.header{
+margin-bottom:20px;
+}
+
+.header h1{
+font-size:24px;
+}
+
+.header p{
+font-size:14px;
+opacity:0.8;
+}
+
+/* Checklist */
+
+.checklist{
+margin-top:20px;
+text-align:left;
+}
+
+.item{
+
+display:flex;
+align-items:center;
+
+background:rgba(255,255,255,0.2);
+
+padding:10px;
+
+border-radius:8px;
+
+margin-bottom:10px;
+
+transition:0.2s;
+
+}
+
+.item:hover{
+background:rgba(255,255,255,0.35);
+}
+
+.item input{
+margin-right:10px;
+}
+
+/* Buttons */
+
+.buttons{
+
+margin-top:20px;
+
+display:flex;
+
+justify-content:space-between;
+
+}
+
+button{
+
+padding:10px 15px;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+font-size:14px;
+
+}
+
+.darkbtn{
+
+background:#333;
+color:white;
+
+}
+
+.resetbtn{
+
+background:#ff4d4d;
+color:white;
+
+}
+
+/* Status */
+
+.status{
+
+margin-top:15px;
+
+font-size:14px;
+
+}
+
+/* Dark Mode */
+
+.dark{
+
+background:#121212;
+
+}
+
+.dark .app{
+
+background:#1f1f1f;
+
+}
+
+.dark .item{
+
+background:#2b2b2b;
+
+}
+
+/* ==========================
+   History Button
+========================== */
+
+#historyBtn{
+
+position:fixed;
+
+top:25px;
+left:25px;
+
+padding:10px 15px;
+
+background:rgba(255,255,255,0.2);
+
+border:1px solid rgba(255,255,255,0.3);
+
+border-radius:8px;
+
+color:white;
+
+backdrop-filter:blur(8px);
+
+cursor:pointer;
+
+}
+
+/* ==========================
+   History Popup
+========================== */
+
+#historyPopup{
+
+position:fixed;
+
+top:0;
+left:-320px;
+
+width:300px;
+height:100%;
+
+background:rgba(0,0,0,0.7);
+
+backdrop-filter:blur(12px);
+
+color:white;
+
+padding:20px;
+
+transition:0.4s;
+
+overflow-y:auto;
+
+}
+
+#historyPopup.show{
+
+left:0;
+
+}
+
+#historyPopup h3{
+
+margin-bottom:20px;
+
+}
+
+#historyPopup ul{
+
+list-style:none;
+
+}
+
+#historyPopup li{
+
+background:rgba(255,255,255,0.15);
+
+padding:10px;
+
+border-radius:6px;
+
+margin-bottom:10px;
+
+font-size:13px;
+
+}
+/* ==========================
+Progress Bar
+========================== */
+
+#progressContainer{
+
+width:100%;
+height:10px;
+
+background:rgba(255,255,255,0.2);
+
+border-radius:10px;
+
+margin-top:15px;
+
+overflow:hidden;
+
+}
+
+#progressBar{
+
+height:100%;
+
+width:0%;
+
+background:#4CAF50;
+
+transition:0.3s;
+
+}
+
+
+/* ==========================
+Weekly Report
+========================== */
+
+#weeklyReportBox{
+
+margin-top:15px;
+
+background:rgba(255,255,255,0.15);
+
+padding:10px;
+
+border-radius:8px;
+
+font-size:13px;
+
+}
+
+#weekData p{
+
+font-size:12px;
+
+margin-top:5px;
+
+}

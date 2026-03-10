@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Room Reminder</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- History Button -->
+<button id="historyBtn" onclick="toggleHistory()">History</button>
+
+<!-- History Popup -->
+<div id="historyPopup">
+
+<h3>Reset History</h3>
+
+<ul id="historyList"></ul>
+
+</div>
+
+<div class="app">
+
+<div class="header">
+<h1>Room Reminder</h1>
+<p>Daily checklist for your room</p>
+</div>
+
+<!-- Weekly Report (NEW FEATURE) -->
+<div id="weeklyReportBox">
+<h3>Weekly Report</h3>
+<div id="weekData"></div>
+</div>
+
+<!-- Progress Bar (NEW FEATURE) -->
+<div id="progressContainer">
+<div id="progressBar"></div>
+</div>
+
+<div class="checklist">
+
+<div class="item">
+<input type="checkbox" id="c1"> Turn off lights
+</div>
+
+<div class="item">
+<input type="checkbox" id="c2"> Turn off fan
+</div>
+
+<div class="item">
+<input type="checkbox" id="c3"> Remove charger
+</div>
+
+<div class="item">
+<input type="checkbox" id="c4"> Close window
+</div>
+
+<div class="item">
+<input type="checkbox" id="c5"> Lock door
+</div>
+
+</div>
+
+<div class="buttons">
+<button class="darkbtn" onclick="toggleDark()">Dark Mode</button>
+<button class="resetbtn" onclick="resetList()">Reset</button>
+</div>
+
+<div class="status" id="status">
+Waiting for reminder...
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
